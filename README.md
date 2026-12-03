@@ -26,7 +26,7 @@ Abre `index.html` en el navegador o inicia Live Server desde VS Code.
 
 ## Enlace de mi página web
 
-[Visitar Biblioteca Triple Peaks](PEGA_AQUÍ_EL_ENLACE)
+[Visitar Biblioteca Triple Peaks](https://gabs013.github.io/biblioteca-triple-peaks/)
 
 ## Autora
 
