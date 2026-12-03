@@ -1,9 +1,33 @@
-# Proyecto 3: Biblioteca Triple Peaks
+# Biblioteca Triple Peaks
 
-La página web de la Biblioteca Triple Peaks es el tercer proyecto en el programa de Desarrollo web de TripleTen. Fue creado utilizando HTML y CSS, con base en un brief de diseño.
+Sitio web estático de recomendaciones de lectura para la Biblioteca Triple Peaks. Presenta libros seleccionados con sus sinopsis y referencias editoriales. Desarrollado con HTML y CSS a partir de un brief de diseño.
 
-## Características del proyecto
+## Vista previa
+
+![Vista previa de mi Bliblioteca Triple Peaks](./images/readme-biblioteca-peaks.png)
+
+## Contenido
+
+- Recomendaciones de libros.
+- Sinopsis y referencias editoriales.
+- Diseño de página con Flexbox y posicionamiento.
+
+## Tecnologías
 
 - HTML5 semántico
+- CSS3
 - Flexbox
 - Posicionamiento
+- Metodología BEM
+
+## Ejecutar localmente
+
+Abre `index.html` en el navegador o inicia Live Server desde VS Code.
+
+## Enlace de mi página web
+
+[Visitar Biblioteca Triple Peaks](PEGA_AQUÍ_EL_ENLACE)
+
+## Autora
+
+Gabriela Arroyo
